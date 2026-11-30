@@ -78,15 +78,10 @@ const workshopData = {
       day: "Friday, 11 December 2026",
       sessions: [
         {
-          time: "09:30 - 11:00",
-          title: "Complexity",
+          time: "09:15 - 10:00",
+          title: "Complexity and Quantum Computation",
           isBreak: false,
           talks: [
-            {
-              title: "TBA",
-              speakers: ["TBD"],
-              abstract: "",
-            },
             {
               title:
                 "Multipartition Communication Complexity and Algebraic Complexity",
@@ -98,13 +93,13 @@ const workshopData = {
           ],
         },
         {
-          time: "11:00 - 11:30",
-          title: "Tea break",
+          time: "10:00 - 10:30",
+          title: "Break",
           isBreak: true,
         },
         {
-          time: "11:30 - 13:00",
-          title: "Complexity",
+          time: "10:30 - 11:15",
+          title: "Complexity and Quantum Computation",
           isBreak: false,
           talks: [
             {
@@ -116,27 +111,29 @@ const workshopData = {
               // bio: "Rohit Gurjar is a faculty member in the CSE department at IIT Bombay since 2018. His research interests center on theoretical computer science, specifically Computational Complexity, Derandomization, Polyhedral Combinatorics, and Parallel Complexity. In particular, he has worked on the polynomial identity testing, bipartite matching and related combinatorial problems. Before joining IITB, he did his postdocs at the University of Ulm (Germany), Tel Aviv University (Israel), and Caltech (USA), and obtained his Ph.D. from IIT Kanpur.",
             },
             {
-              title: "TBA",
-              speakers: ["TBD"],
-              abstract: "",
+              title:
+                "Quantum Walks: From Algorithms to Building Quantum Computers",
+              speakers: ["cm-chandrashekar"],
+              abstract:
+                "Random walks are among the most versatile tools in computer science, underlying algorithms for search, sampling, graph analysis and optimisation. Their quantum counterpart, the quantum walk, replaces probabilities with amplitudes that interfere. The walker spreads quadratically faster than a classical one, and this simple change has far-reaching consequences.\n\nThis talk introduces quantum walks from first principles and follows them through three roles. First, as an algorithmic tool: quantum walks give speed-ups for search and for problems on graphs and offer a natural way to rank nodes in networks. Second, as a simulator of nature: with suitably engineered walks we can reproduce the dynamics of relativistic particles, neutrino oscillations and energy transport in complex systems, turning a quantum computer into a programmable laboratory. Third, as a primitive for computer architecture: I will describe our framework showing that discrete-time quantum walks alone suffice for universal quantum computation, so a quantum computer can be designed as a walk on a suitably chosen graph. \n\nI will conclude by showing how we realised this architecture experimentally, encoding qubits in photons to demonstrate universal gates, multi-qubit entanglement and small algorithms on a six-qubit photonic processor.",
             },
           ],
         },
         {
-          time: "13:00 - 14:00",
+          time: "12:00 - 14:00",
           title: "Lunch",
           isBreak: true,
         },
         {
           time: "14:00 - 15:30",
-          title: "AI, ML & Quantum",
+          title: "AI and ML",
           isBreak: false,
           talks: [
             {
               title: "Measuring Oral Reading Fluency at Scale",
               speakers: ["preeti-rao"],
               abstract:
-                'Foundational literacy and numeracy are the cornerstones of India\'s New Education Policy (NEP 2020) which also recommends competency-based learning where assessments play a critical role. A key indicator of reading ability is oral reading fluency (ORF), traditionally used to evaluate critical literacy proficiencies including language understanding. Given the time and resource intensive nature of such assessment, it is of interest to automate the measurement of reading fluency.  We discuss the considerations that arise in view of speech processing paradigms that range from knowledge-based feature engineering to deep learning from labeled data. In the case of automated educational assessments, both, prediction performance and the interpretability of outcomes, are critical. We present a journey through field data collection, computational modeling of pedagogical rubrics and working around limitations of state-of-the-art algorithms in the real world to achieve an objective and reliable implementation of ORF measurement at scale. The TARA system, developed at IIT Bombay, was endorsed last year by the Ministry of Education for country-wide deployment of foundational literacy assessment. (<a href="https://www.youtube.com/watch?v=VrfrgS9JK_Q" target="_blank" rel="noopener noreferrer">YouTube Link</a>)',
+                "Foundational literacy and numeracy are the cornerstones of India's New Education Policy (NEP 2020) which also recommends competency-based learning where assessments play a critical role. A key indicator of reading ability is oral reading fluency (ORF), traditionally used to evaluate critical literacy proficiencies including language understanding. Given the time and resource intensive nature of such assessment, it is of interest to automate the measurement of reading fluency.  We discuss the considerations that arise in view of speech processing paradigms that range from knowledge-based feature engineering to deep learning from labeled data. In the case of automated educational assessments, both, prediction performance and the interpretability of outcomes, are critical. We present a journey through field data collection, computational modeling of pedagogical rubrics and working around limitations of state-of-the-art algorithms in the real world to achieve an objective and reliable implementation of ORF measurement at scale. The TARA system, developed at IIT Bombay, was endorsed last year by the Ministry of Education for country-wide deployment of foundational literacy assessment. (<a href=\"https://www.youtube.com/watch?v=VrfrgS9JK_Q\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube Link</a>)",
             },
             {
               title: "Teaching AI Models What You Really Want Them to Learn",
@@ -152,20 +149,13 @@ const workshopData = {
           isBreak: true,
         },
         {
-          time: "16:00 - 17:30",
-          title: "AI, ML & Quantum",
+          time: "16:00 - 16:45",
+          title: "AI and ML",
           isBreak: false,
           talks: [
             {
-              title:
-                "Quantum Walks: From Algorithms to Building Quantum Computers",
-              speakers: ["cm-chandrashekar"],
-              abstract:
-                "Random walks are among the most versatile tools in computer science, underlying algorithms for search, sampling, graph analysis and optimisation. Their quantum counterpart, the quantum walk, replaces probabilities with amplitudes that interfere. The walker spreads quadratically faster than a classical one, and this simple change has far-reaching consequences.\n\nThis talk introduces quantum walks from first principles and follows them through three roles. First, as an algorithmic tool: quantum walks give speed-ups for search and for problems on graphs and offer a natural way to rank nodes in networks. Second, as a simulator of nature: with suitably engineered walks we can reproduce the dynamics of relativistic particles, neutrino oscillations and energy transport in complex systems, turning a quantum computer into a programmable laboratory. Third, as a primitive for computer architecture: I will describe our framework showing that discrete-time quantum walks alone suffice for universal quantum computation, so a quantum computer can be designed as a walk on a suitably chosen graph. \n\nI will conclude by showing how we realised this architecture experimentally, encoding qubits in photons to demonstrate universal gates, multi-qubit entanglement and small algorithms on a six-qubit photonic processor.",
-            },
-            {
-              title: "TBA",
-              speakers: ["TBD"],
+              title: "Title and abstract TBA",
+              speakers: ["nisheeth-vishnoi"],
               abstract: "",
             },
           ],
@@ -236,6 +226,13 @@ const workshopData = {
       affiliation: "Indian Institute of Technology Bombay",
       image: "assets/rohit-gurjar.webp",
       website: "https://www.cse.iitb.ac.in/~rgurjar/",
+    },
+    {
+      anchor: "nisheeth-vishnoi",
+      name: "Nisheeth Vishnoi",
+      affiliation: "Yale University",
+      image: "assets/nisheeth-vishnoi.webp",
+      website: "https://www.cs.yale.edu/homes/vishnoi/",
     },
   ],
   sponsors: [
