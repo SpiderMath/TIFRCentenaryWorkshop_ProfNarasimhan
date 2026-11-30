@@ -13,12 +13,13 @@ DATA_FILE = Path(__file__).resolve().parents[1] / "js" / "data.js"
 
 # These are the only schedule slots the script edits.
 SLOTS = [
-    ("Algorithms & Formal Methods", "09:15 - 10:00"),
-    ("Algorithms & Formal Methods", "10:30 - 12:00"),
-    ("Complexity & Cryptography", "09:30 - 11:00"),
-    ("Complexity & Cryptography", "11:30 - 13:00"),
-    ("AI, ML & Quantum", "14:00 - 15:30"),
-    ("AI, ML & Quantum", "16:00 - 17:30"),
+    ("Algorithms", "09:15 - 10:00"),
+    ("Algorithms", "10:30 - 12:00"),
+    ("Complexity and Quantum Computation", "09:15 - 10:00"),
+    ("Complexity and Quantum Computation", "10:30 - 11:15"),
+    ("Complexity and Quantum Computation", "11:15 - 12:00"),
+    ("AI and ML", "14:00 - 15:30"),
+    ("AI and ML", "16:00 - 16:45"),
 ]
 
 JS_STRING = r'"(?:\\.|[^"\\])*"'
