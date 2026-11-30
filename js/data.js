@@ -30,7 +30,7 @@ const workshopData = {
         },
         {
           time: "10:30 - 12:00",
-          title: "Algorithms & Formal Methods",
+          title: "Algorithms",
           isBreak: false,
           talks: [
             {
