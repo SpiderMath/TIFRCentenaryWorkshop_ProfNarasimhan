@@ -154,9 +154,9 @@ const workshopData = {
           isBreak: false,
           talks: [
             {
-              title: "Title and abstract TBA",
+              title: "Human Ability in the Presence of AI Assistance",
               speakers: ["nisheeth-vishnoi"],
-              abstract: "",
+              abstract: "How do human and AI abilities jointly shape decisions about when and how to delegate tasks to AI, and how do these decisions, in turn, affect human ability over time? In this talk, I will present two mathematical models to study these questions.",
             },
           ],
         },
