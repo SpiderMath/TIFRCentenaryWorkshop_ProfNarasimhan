@@ -3,6 +3,19 @@
   // Set "active" to true/false to turn an item on or off globally.
   // In "pages", set boolean flags to control on which pages the notice appears.
   const siteNotices = [
+      {
+          id: "registration-for-the-workshop-is-now-closed",
+          title: "Registration for the workshop is now closed",
+          html: "If you would like to attend, please send an email to <a href=\"mailto:rncentenary@tifr.res.in\">rncentenary@tifr.res.in</a> with your name and organisational affiliation",
+          active: true,
+          pages: {
+              home: true,
+              programme: false,
+              participate: false,
+              publicLecture: false,
+              remembering: false
+          }
+      },
     {
       id: "accepted-posters",
       title: "Accepted student posters",
