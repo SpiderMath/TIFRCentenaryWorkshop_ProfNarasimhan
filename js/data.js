@@ -5,7 +5,7 @@ const workshopData = {
       sessions: [
         {
           time: "09:00 - 09:15",
-          title: "Welcome address (Director & Dean)",
+          title: "Welcome address",
           isBreak: false,
         },
         {
@@ -15,11 +15,9 @@ const workshopData = {
           talks: [
             {
               title:
-                "Time Series As A Unit Square: Towards a Compute Efficient Foundation Model",
-              speakers: ["devavrat-shah"],
-              abstract:
-                "A Time Series Foundation Model (TSFM) takes in-context time series input to produce a forecast for it. Generic TSFM achieves this by embedding input time series using encoding map and applying a decoding map to produce forecast, where encoding-decoding maps are learnt using pre-training data. The choice of architecture, pre-training data utilized determine the out-of-sample model performance. Existing TSFMs typically require a rich pre-training dataset with large architecture leading to compute intensive training as well as inference. In this work, we are motivated to develop a compute efficient architecture for TSFM without sacrificing performance. Towards that, we introduce an embedding of time series that maps them, in a lossless manner, to a unit square (i.e [0, 1]^2) or equivalently a 2D image: it's intuitive and simple, i.e. computationally straightforward; it's universal, i.e. does not depend on any training data and works for any time series. With this embedding, we introduce an architecture where time series foundation model naturally maps to traditional supervised learning problem. The architecture has flexibility, in addition, of combining any of the existing models to produce a TSFM that is computationally efficient without sacrificing performance. The model architecture also provides ability to tradeoff accuracy with compute cost of inference. We evaluate its performance in terms of forecasting accuracy as well as computational cost and compare with respect to an existing pre-trained TSFM to conclude that it achieves computational efficiency without sacrificing performance.",
-              // bio: "Devavrat Shah is an Andrew (1956) and Erna Viterbi Professor of Electrical Engineering and Computer Science at MIT. In 2013, he co-founded AI start-up Celect (part of Nike) to help retailers with allocation and fulfillment. In 2019, he is co-founder of Ikigai Labs.",
+                "From Graphs to (Poly) Matroids: The Utility of the Perspective",
+              speakers: ["chandra-chekuri"],
+              abstract: "",
             },
           ],
         },
@@ -41,9 +39,11 @@ const workshopData = {
             },
             {
               title:
-                "From Graphs to (Poly) Matroids: The Utility of the Perspective",
-              speakers: ["chandra-chekuri"],
-              abstract: "",
+                "Time Series As A Unit Square: Towards a Compute Efficient Foundation Model",
+              speakers: ["devavrat-shah"],
+              abstract:
+                "A Time Series Foundation Model (TSFM) takes in-context time series input to produce a forecast for it. Generic TSFM achieves this by embedding input time series using encoding map and applying a decoding map to produce forecast, where encoding-decoding maps are learnt using pre-training data. The choice of architecture, pre-training data utilized determine the out-of-sample model performance. Existing TSFMs typically require a rich pre-training dataset with large architecture leading to compute intensive training as well as inference. In this work, we are motivated to develop a compute efficient architecture for TSFM without sacrificing performance. Towards that, we introduce an embedding of time series that maps them, in a lossless manner, to a unit square (i.e [0, 1]^2) or equivalently a 2D image: it's intuitive and simple, i.e. computationally straightforward; it's universal, i.e. does not depend on any training data and works for any time series. With this embedding, we introduce an architecture where time series foundation model naturally maps to traditional supervised learning problem. The architecture has flexibility, in addition, of combining any of the existing models to produce a TSFM that is computationally efficient without sacrificing performance. The model architecture also provides ability to tradeoff accuracy with compute cost of inference. We evaluate its performance in terms of forecasting accuracy as well as computational cost and compare with respect to an existing pre-trained TSFM to conclude that it achieves computational efficiency without sacrificing performance.",
+              // bio: "Devavrat Shah is an Andrew (1956) and Erna Viterbi Professor of Electrical Engineering and Computer Science at MIT. In 2013, he co-founded AI start-up Celect (part of Nike) to help retailers with allocation and fulfillment. In 2019, he is co-founder of Ikigai Labs.",
             },
           ],
         },
