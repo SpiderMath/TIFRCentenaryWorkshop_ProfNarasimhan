@@ -72,6 +72,12 @@ const workshopData = {
             "Recent advances in machine learning have led to novel AI-based solutions to challenging computational problems of societal importance. Yet, the state-of-the-art models do not provide reliable explanations of how they make decisions, and can make occasional mistakes on even simple problems. The resulting lack of assurance and trust are obstacles to their adoption in high stakes applications such as clinical decision making. In this talk, I will first explain the problem of forecasting impending cardiac arrest by monitoring ECG signals for in-hospital patients. Then I will discuss both exciting recent advances and remaining challenges in developing an AI-based solution that clinicians can trust and deploy.",
           isBreak: false,
         },
+        {
+          time: "19:30 - 21:30",
+          title: "Workshop banquet",
+          isBreak: true,
+        },
+
       ],
     },
     {
