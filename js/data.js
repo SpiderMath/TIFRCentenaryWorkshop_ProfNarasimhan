@@ -17,7 +17,7 @@ const workshopData = {
               title:
                 "From Graphs to (Poly) Matroids: The Utility of the Perspective",
               speakers: ["chandra-chekuri"],
-              abstract: "",
+              abstract: "Karger's random contraction algorithm for the global minimum cut in a graph has inspired many developments in graphs and beyond. Karger pointed out that his algorithm can be viewed from a matroidal perspective, through the edges of the graph. From this perspective, cuts, cycles and spanning trees become quotients, circuits and bases of the graphic matroid. Results for graphs then often extend naturally to matroids and polymatroids, and the general setting can lead to simpler, unified algorithms and proofs. I will illustrate this with three recent examples. The first is random contraction for finding minimum quotients in polymatroids, which unifies min-cut algorithms for graphs, hypergraphs and hedgegraphs. The second is a single random deletion algorithm that finds shortest circuits in regular matroids, which covers both minimum cuts and shortest cycles in graphs. The third is approximate min-max theorems and efficient algorithms for packing bases and covering by independent sets in polymatroids. These generalize the classical theorems of Tutte and Nash-Williams on disjoint spanning trees and arboricity.\n\n Based on joint works with several co-authors.",
             },
           ],
         },
