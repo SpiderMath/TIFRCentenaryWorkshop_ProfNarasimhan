@@ -1579,6 +1579,10 @@ body::before {
   }
 }
 
+.abstract-drawer {
+  overflow: hidden;
+}
+
 .subtalk-abstract-body {
   margin-top: 0.35rem;
   padding: 0.5rem 0.75rem;

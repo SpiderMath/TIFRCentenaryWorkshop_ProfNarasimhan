@@ -109,7 +109,7 @@
                     </svg>
                 </button>
             `,
-            body: `<div id="${id}" class="subtalk-abstract-body" hidden>${abstract}</div>`,
+            body: `<div id="${id}" class="abstract-drawer" hidden><div class="subtalk-abstract-body">${abstract}</div></div>`,
         };
     }
 
@@ -193,9 +193,31 @@
         if (!toggle) return;
 
         const body = document.getElementById(toggle.getAttribute("aria-controls"));
-        const expanded = body.hidden;
-        body.hidden = !expanded;
+        const expanded = toggle.getAttribute("aria-expanded") !== "true";
         toggle.setAttribute("aria-expanded", expanded);
+
+        if (!body.animate || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            body.hidden = !expanded;
+            return;
+        }
+
+        const running = body.getAnimations()[0];
+        if (running) {
+            running.reverse();
+            return;
+        }
+
+        body.hidden = false;
+        const animation = body.animate(
+            [
+                { height: "0px", opacity: 0 },
+                { height: `${body.getBoundingClientRect().height}px`, opacity: 1 },
+            ],
+            { duration: 150, easing: "ease-in-out", direction: expanded ? "normal" : "reverse" },
+        );
+        animation.onfinish = function () {
+            body.hidden = toggle.getAttribute("aria-expanded") === "false";
+        };
     });
 
     // 3. Render Confirmed Speakers Directory
