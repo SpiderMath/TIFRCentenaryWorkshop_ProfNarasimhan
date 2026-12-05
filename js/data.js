@@ -65,7 +65,7 @@ const workshopData = {
         },
         {
           time: "17:30 - 19:00",
-          title: "2026 Prof. R. Narasimhan Memorial Lecture",
+          title: "2026 Prof. R. Narasimhan Memorial Lecture: Trustworthy AI for Clinical Decision Making",
           speakers: ["rajeev-alur"],
           publicLectureUrl: "public-lecture.html",
           abstract:
