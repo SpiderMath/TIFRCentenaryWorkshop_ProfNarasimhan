@@ -3,3 +3,4 @@
 .Agents
 scripts/__pycache__/
 .ruff_cache
+*.code-workspace
