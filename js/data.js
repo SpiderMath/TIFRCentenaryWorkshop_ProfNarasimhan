@@ -104,7 +104,7 @@ const workshopData = {
           isBreak: true,
         },
         {
-          time: "10:30 - 11:15",
+          time: "10:30 - 12:00",
           title: "Complexity and Quantum Computation",
           isBreak: false,
           talks: [
