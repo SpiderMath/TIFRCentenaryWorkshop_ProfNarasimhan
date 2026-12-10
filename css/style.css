@@ -865,12 +865,29 @@ body::before {
 }
 
 .lecture-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
   font-size: 0.85rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--color-accent-blue);
   margin-bottom: 0.5rem;
+}
+
+.lecture-video-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.lecture-video-link:hover,
+.lecture-video-link:focus-visible {
+  text-decoration: underline;
 }
 
 .lecture-title {

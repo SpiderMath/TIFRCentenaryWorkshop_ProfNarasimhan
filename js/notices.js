@@ -3,6 +3,19 @@
   // Set "active" to true/false to turn an item on or off globally.
   // In "pages", set boolean flags to control on which pages the notice appears.
   const siteNotices = [
+    {
+      id: "public-lecture-on-youtube",
+      title: "Public lecture on YouTube",
+      html: `<p>Watch Prof. Rajeev Alur’s lecture, <a href="https://www.youtube.com/watch?v=YE9-PZGLMk4" target="_blank" rel="noopener noreferrer">Trustworthy AI for Clinical Decision Making</a>, on YouTube.</p>`,
+      active: true,
+      pages: {
+        home: true,
+        programme: false,
+        participate: false,
+        publicLecture: false,
+        remembering: false,
+      },
+    },
       {
           id: "registration-for-the-workshop-is-now-closed",
           title: "Registration for the workshop is now closed",
